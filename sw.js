@@ -1,5 +1,5 @@
-// Ascensión 4.1: actualización de interfaz del entrenador (2026-12-23).
-const SHELL='ascension-shell-v41',PRIVATE='ascension-private-v41';
+// Ascensión 4.2: tutor, investigación y progreso.
+const SHELL='ascension-shell-v42',PRIVATE='ascension-private-v41';
 const ASSETS=['index.html','style.css','data.js','app.js','v3.js','mobile.js','merge.js','sync.js','private-library.js','books.json','knowledge_seed.json','viewer.html','manifest.json','icon-192.png','icon-512.png'];
 const base=self.registration.scope;
 const key=path=>new URL(path,base).href;
