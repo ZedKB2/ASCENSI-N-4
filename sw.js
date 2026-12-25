@@ -1,5 +1,5 @@
-// Ascensión 4.8: tutor, investigación y progreso.
-const SHELL='ascension-shell-v48',PRIVATE='ascension-private-v41';
+// Ascensión 4.9: tutor, investigación y progreso.
+const SHELL='ascension-shell-v49',PRIVATE='ascension-private-v41';
 const ASSETS=['index.html','style.css','data.js','app.js','v3.js','mobile.js','merge.js','sync.js','private-library.js','books.json','knowledge_seed.json','viewer.html','manifest.json','icon-192.png','icon-512.png'];
 const base=self.registration.scope;
 const key=path=>new URL(path,base).href;
